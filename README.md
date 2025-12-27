@@ -11,7 +11,8 @@ Production-style Computer Vision mini-product: scan a document photo (perspectiv
 - Docker Compose (one command run)
 
 ## Demo
-> Add screenshots after you run the UI.
+<img width="2227" height="1100" alt="image" src="https://github.com/user-attachments/assets/c37fd676-7729-4c92-a889-a8b81fc27c58" />
+
 - `screenshots/ui.png` (original vs scanned)
 - `screenshots/ocr_boxes.png` (boxes overlay)
 
